@@ -2,7 +2,7 @@ Welcome to the dhs-oneapp wiki!
 
 ## Facts
 - As of May 2020, NJ SNAP served about 700,000 New Jerseyans in 356,000 households
-- Application currently supports English and Spanish, with many additional languages available in PDF/paper applications.
+- The NJ online application currently supports English and Spanish, with many additional languages available in PDF/paper applications.
 
 ## Quirks
 - If an item is marked as required on a page, you must complete all required fields on the page in order to provide any information on that page. Completing any given page is not required, though, and you can skip around in the application. We need to consider how to indicate that something is required for completing an application and receiving benefits, but not required to submit the application. 
