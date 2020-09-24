@@ -1,5 +1,14 @@
 Welcome to the dhs-oneapp wiki!
 
+## Facts
+- As of May 2020, NJ SNAP served about 700,000 New Jerseyans in 356,000 households
+
+
+## Federal guidance
+
+USDA Food and Nutrition Service (FNS):
+- [FNS SNAP Guidance Best Practices for Online SNAP Applications](https://fns-prod.azureedge.net/sites/default/files/snap/Best-Practices-for-Online-SNAP-Applications.pdf)
+
 
 ## Friends and prior art
 USDS
