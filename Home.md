@@ -20,12 +20,18 @@ USDA Food and Nutrition Service (FNS):
 
 
 ## Friends and prior art
-USDS
+### Design decisions
+- [Design better forms](https://medium.com/nextux/design-better-forms-96fadca0f49c)
+- [Wizards: Definition and Design Recommendations](https://www.nngroup.com/articles/wizards/)
+- [Better Form Design: One Thing Per Page (Case Study)](https://www.smashingmagazine.com/2017/05/better-form-design-one-thing-per-page/)
+- [One thing per page](https://designnotes.blog.gov.uk/2015/07/03/one-thing-per-page/)
+
+### USDS
 - [Mapping the applicant experience of benefit enrollment report](https://usds.github.io/benefits-enrollment-prototype/assets/discovery-findings-mapping-enrollment-Nov2016.pdf)
 - [Benefits enrollment prototype](https://usds.github.io/benefits-enrollment-prototype/)
 - Benefit enrollment [repo notes](https://github.com/usds/usds/tree/master/deep-dives/Archive/HHS-Eligibility) and [blog post](https://medium.com/the-u-s-digital-service/redesigning-the-journey-to-critical-benefits-for-americans-in-poverty-2ca068591f32#.226ppz9qs)
 
-Code for America
+### Code for America
 - [Safety Net Blueprint](https://www.codeforamerica.org/safetynetblueprint/)
 - [SNAP stories and facts](https://snapstories.codeforamerica.org/)
 - [Get CalFresh](https://www.getcalfresh.org/)
@@ -36,10 +42,10 @@ Code for America
 - [Bringing Social Safety Net Benefits Online](https://www.codeforamerica.org/features/bringing-social-safety-net-benefits-online/)
 - [COVID-19’s Impact on the Social Safety Net](https://www.codeforamerica.org/news/covid-19s-impact-on-the-social-safety-net)
 
-18F
+### 18F
 - [SNAP eligibility checker](https://github.com/18F/snap-api-prototype)
 
-Also
+### Also
 - [Center on Budget & Policy Priorities: SNAP Online - A Review of State Government SNAP Websites](https://www.cbpp.org/research/food-assistance/snap-online-a-review-of-state-government-snap-websites)
 - [NAVA Integrating Eligibility and Enrollment for Health and Human Services](https://www.navapbc.com/case-studies/integrating-eligibility-and-enrollment-for-health-and-human-services.html)
 - [Beek Center: Technology, Data, and Design-Enabled Approaches for a More Responsive, Effective Social Safety Net](https://beeckcenter.georgetown.edu/wp-content/uploads/2020/07/SSN-Report-V4.pdf)
