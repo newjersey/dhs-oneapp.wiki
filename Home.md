@@ -14,6 +14,17 @@ Welcome to the dhs-oneapp wiki!
 - Plain language, simple instructions is very well received.
 - Preferred not creating accounts
 
+## Systems
+FAMIS
+- mainframe manages eligibility
+OneTrac 
+- created to centralize and fix federal SNAP application timeliness issues
+- handles all case tracking and notice generations
+UAP 
+- created so folks don't have to learn FAMIS
+- UI talks through screenscraping
+- G-Link session in the back, batches it so it goes into FAMIS
+
 ## Federal guidance
 
 USDA Food and Nutrition Service (FNS):
