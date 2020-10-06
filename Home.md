@@ -17,6 +17,7 @@ Welcome to the dhs-oneapp wiki!
 ## Systems
 FAMIS
 - mainframe manages eligibility
+- there's a UAT database in mainframe for testing
 
 OneTrac 
 - created to centralize and fix federal SNAP application timeliness issues
